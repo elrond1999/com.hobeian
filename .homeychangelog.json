@@ -34,5 +34,8 @@
   },
   "1.0.11": {
     "en": "Retain soil sensor settings history and report timing across restarts, add copyable diagnostics in app settings, and observe native Zigbee reports alongside Tuya datapoints. Reduce repetitive logs so reports remain useful when submitted later."
+  },
+  "1.0.12": {
+    "en": "Add experimental support for the HOBEIAN ZG-204ZK presence sensor, with presence detection and battery level."
   }
 }

@@ -4,6 +4,7 @@ Supported devices:
 - ZG-303Z Soil Sensor: soil moisture, temperature, air humidity, battery level, and dry-soil alarm.
 - AY-303Z Soil Sensor (AOYAN): soil moisture, temperature, air humidity, battery level, and dry-soil alarm.
 - ZG-204ZX 24GHz Presence Sensor: presence, illuminance, temperature, humidity, and battery level.
+- ZG-204ZK 24GHz Presence Sensor (experimental): presence and battery level.
 - ZG-227Z Temperature & Humidity Sensor: temperature, humidity, and battery level.
 - ZG-222Z Water Leak Sensor: water leak, tamper, low-battery alarm, and battery level.
 

@@ -7,6 +7,12 @@ Historical entries are reconstructed from `.homeychangelog.json` and the previou
 
 ## [Unreleased]
 
+## [1.0.12] - 2026-11-30
+
+### Added
+
+- Experimental presence and battery reporting for the HOBEIAN ZG-204ZK sensor.
+
 ## [1.0.11] - 2026-10-26
 
 ### Added
@@ -105,7 +111,8 @@ Historical entries are reconstructed from `.homeychangelog.json` and the previou
 
 - Initial ZG-303Z soil sensor support with soil moisture, temperature, humidity, battery level, and water shortage alarm.
 
-[Unreleased]: https://github.com/elrond1999/com.hobeian/compare/v1.0.11...HEAD
+[Unreleased]: https://github.com/elrond1999/com.hobeian/compare/v1.0.12...HEAD
+[1.0.12]: https://github.com/elrond1999/com.hobeian/compare/v1.0.11...v1.0.12
 [1.0.11]: https://github.com/elrond1999/com.hobeian/compare/v1.0.10...v1.0.11
 [1.0.10]: https://github.com/elrond1999/com.hobeian/compare/v1.0.9...v1.0.10
 [1.0.9]: https://github.com/elrond1999/com.hobeian/compare/v1.0.8...v1.0.9
