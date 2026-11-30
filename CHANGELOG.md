@@ -7,6 +7,16 @@ Historical entries are reconstructed from `.homeychangelog.json` and the previou
 
 ## [Unreleased]
 
+## [1.0.13] - 2026-11-30
+
+### Fixed
+
+- Accept valid ZG-204ZK presence values in Boolean, enum and numeric Tuya reports.
+
+### Added
+
+- Add ZG-204ZK diagnostics for Tuya report formats and IAS Zone status changes.
+
 ## [1.0.12] - 2026-11-30
 
 ### Added
@@ -111,7 +121,8 @@ Historical entries are reconstructed from `.homeychangelog.json` and the previou
 
 - Initial ZG-303Z soil sensor support with soil moisture, temperature, humidity, battery level, and water shortage alarm.
 
-[Unreleased]: https://github.com/elrond1999/com.hobeian/compare/v1.0.12...HEAD
+[Unreleased]: https://github.com/elrond1999/com.hobeian/compare/v1.0.13...HEAD
+[1.0.13]: https://github.com/elrond1999/com.hobeian/compare/v1.0.12...v1.0.13
 [1.0.12]: https://github.com/elrond1999/com.hobeian/compare/v1.0.11...v1.0.12
 [1.0.11]: https://github.com/elrond1999/com.hobeian/compare/v1.0.10...v1.0.11
 [1.0.10]: https://github.com/elrond1999/com.hobeian/compare/v1.0.9...v1.0.10

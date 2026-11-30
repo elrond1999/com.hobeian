@@ -37,5 +37,8 @@
   },
   "1.0.12": {
     "en": "Add experimental support for the HOBEIAN ZG-204ZK presence sensor, with presence detection and battery level."
+  },
+  "1.0.13": {
+    "en": "Recognize more ZG-204ZK presence report formats and include Tuya and IAS Zone observations in diagnostics."
   }
 }
