@@ -7,6 +7,12 @@ Historical entries are reconstructed from `.homeychangelog.json` and the previou
 
 ## [Unreleased]
 
+## [1.0.14] - 2026-12-01
+
+### Added
+
+- ZG-204ZK advanced settings for detection distance, presence hold time, motion and static sensitivity, the LED indicator, and anti-interference. Saved edits wait for the next wake-up when the sensor is asleep.
+
 ## [1.0.13] - 2026-11-30
 
 ### Fixed
@@ -121,7 +127,8 @@ Historical entries are reconstructed from `.homeychangelog.json` and the previou
 
 - Initial ZG-303Z soil sensor support with soil moisture, temperature, humidity, battery level, and water shortage alarm.
 
-[Unreleased]: https://github.com/elrond1999/com.hobeian/compare/v1.0.13...HEAD
+[Unreleased]: https://github.com/elrond1999/com.hobeian/compare/v1.0.14...HEAD
+[1.0.14]: https://github.com/elrond1999/com.hobeian/compare/v1.0.13...v1.0.14
 [1.0.13]: https://github.com/elrond1999/com.hobeian/compare/v1.0.12...v1.0.13
 [1.0.12]: https://github.com/elrond1999/com.hobeian/compare/v1.0.11...v1.0.12
 [1.0.11]: https://github.com/elrond1999/com.hobeian/compare/v1.0.10...v1.0.11

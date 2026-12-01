@@ -40,5 +40,8 @@
   },
   "1.0.13": {
     "en": "Recognize more ZG-204ZK presence report formats and include Tuya and IAS Zone observations in diagnostics."
+  },
+  "1.0.14": {
+    "en": "Add advanced ZG-204ZK settings for detection distance, presence hold time, motion and static sensitivity, the LED indicator, and anti-interference. Edits are saved and sent when the sensor wakes."
   }
 }

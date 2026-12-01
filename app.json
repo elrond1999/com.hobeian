@@ -1,7 +1,7 @@
 {
   "_comment": "This file is generated. Please edit .homeycompose/app.json instead.",
   "id": "com.hobeian",
-  "version": "1.0.13",
+  "version": "1.0.14",
   "compatibility": ">=12.4.0",
   "sdk": 3,
   "platforms": [
@@ -270,6 +270,92 @@
           "CR2450"
         ]
       },
+      "settings": [
+        {
+          "id": "detection_distance",
+          "type": "number",
+          "label": {
+            "en": "Detection Distance"
+          },
+          "hint": {
+            "en": "Maximum radar detection distance. Applies when the sensor next wakes."
+          },
+          "value": 3,
+          "min": 0,
+          "max": 5,
+          "step": 0.01,
+          "units": {
+            "en": "m"
+          }
+        },
+        {
+          "id": "fading_time",
+          "type": "number",
+          "label": {
+            "en": "Presence Hold Time"
+          },
+          "hint": {
+            "en": "How long the sensor reports presence after the last detection. Applies when the sensor next wakes."
+          },
+          "value": 30,
+          "min": 10,
+          "max": 28800,
+          "step": 1,
+          "units": {
+            "en": "seconds"
+          }
+        },
+        {
+          "id": "static_detection_sensitivity",
+          "type": "number",
+          "label": {
+            "en": "Static Detection Sensitivity"
+          },
+          "hint": {
+            "en": "Radar sensitivity to stationary presence. Applies when the sensor next wakes."
+          },
+          "value": 5,
+          "min": 0,
+          "max": 10,
+          "step": 1
+        },
+        {
+          "id": "motion_detection_sensitivity",
+          "type": "number",
+          "label": {
+            "en": "Motion Detection Sensitivity"
+          },
+          "hint": {
+            "en": "Radar sensitivity to moving presence. Applies when the sensor next wakes."
+          },
+          "value": 5,
+          "min": 0,
+          "max": 10,
+          "step": 1
+        },
+        {
+          "id": "indicator",
+          "type": "checkbox",
+          "label": {
+            "en": "LED Indicator"
+          },
+          "hint": {
+            "en": "Enable the sensor's indicator light. Applies when the sensor next wakes."
+          },
+          "value": true
+        },
+        {
+          "id": "anti_interference",
+          "type": "checkbox",
+          "label": {
+            "en": "Anti-Interference"
+          },
+          "hint": {
+            "en": "Reduce false detections from interference. Applies when the sensor next wakes."
+          },
+          "value": false
+        }
+      ],
       "images": {
         "small": "/drivers/zg-204zk/assets/images/small.png",
         "large": "/drivers/zg-204zk/assets/images/large.png"
